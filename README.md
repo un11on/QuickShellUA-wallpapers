@@ -2,7 +2,7 @@
 
 Official curated dark wallpaper collection for [QuickShellUA](https://github.com/un11on/QuickShellUA).
 
-- **Wallpapers:** 505 curated high-resolution images (up to 4K, deduplicated and optimized)
+- **Wallpapers:** 1014 curated high-resolution images (up to 4K, deduplicated and optimized)
 - **Thumbnails:** Lightweight WebP previews in `thumbs/` for instant gallery browsing
 - **Catalog:** Machine-readable [`manifest.json`](manifest.json) consumed directly by QuickShellUA Settings → Wallpapers → Official Pack
 
